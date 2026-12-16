@@ -381,7 +381,7 @@ India.
 
 **Game Name:** Arrow Puzzle : Tap Escape
 
-**Email:** [INSERT OFFICIAL SUPPORT EMAIL]
+**Email:** info@dhanveen.com
 
 We will make reasonable efforts to review and respond to privacy-related requests within the timeframes required by applicable laws.
 
